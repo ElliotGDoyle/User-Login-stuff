@@ -7,8 +7,7 @@ using namespace std;
 
 #include "Account.h"
 
-class Entry : public Account
-{
+class Entry {
     public:
         Entry();
         virtual ~Entry();
@@ -17,7 +16,7 @@ class Entry : public Account
         void Setamount(double val) { amount = val; }
         void AddEntry();
         void PrintEntry();
-        void ListEntries(const vector<Entry>& expenses);
+        //void ListEntries( vector<Entry>& expenses);
 
     protected:
 
